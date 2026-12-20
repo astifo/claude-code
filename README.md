@@ -1,3 +1,5 @@
+<img src=".github/astifo/banner.svg" alt="Claude Code · Astifo" width="100%">
+
 # Claude Code Source Snapshot for Security Research
 
 > This repository mirrors a **publicly exposed Claude Code source snapshot** that became accessible on **March 31, 2026** through a source map exposure in the npm distribution. It is maintained for **educational, defensive security research, and software supply-chain analysis**.
@@ -278,3 +280,7 @@ Built-in and third-party plugins are loaded through the `plugins/` subsystem.
 - It exists to study source exposure, packaging failures, and the architecture of modern agentic CLI systems.
 - The original Claude Code source remains the property of **Anthropic**.
 - This repository is **not affiliated with, endorsed by, or maintained by Anthropic**.
+
+---
+
+<p align="center"><a href="https://github.com/astifo"><img src=".github/astifo/signoff.svg" width="300" alt="Made with 🤍 by Astifo"></a></p>
